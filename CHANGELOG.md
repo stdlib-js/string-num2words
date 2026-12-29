@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-07)
+## Unreleased (2026-12-29)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`f0c4a6f`](https://github.com/stdlib-js/stdlib/commit/f0c4a6f6117ee6cd8aab5afc7880a25498ee1bab) - **docs:** add missing `@throws` tag [(#17923)](https://github.com/stdlib-js/stdlib/pull/17923) _(by Philipp Burckhardt)_
 -   [`a0117e2`](https://github.com/stdlib-js/stdlib/commit/a0117e27e6c47e9f96b3a2017edb2fff6b249683) - **chore:** update keywords [(#13235)](https://github.com/stdlib-js/stdlib/pull/13235) _(by Philipp Burckhardt)_
 
 </details>
